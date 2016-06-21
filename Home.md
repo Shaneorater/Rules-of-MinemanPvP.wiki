@@ -1,5 +1,6 @@
 # **Rules of RacismHCF**
-**PM: Andrew | JustAJoke for suggestions to add in more rules for members.**
+**PM: Andrew | JustAJoke for suggestions to add in more rules.**
+
 Roster of 6/21/16:
 
 **Leader**: _Yogato/Dericous_ and _PandaDesiigner_
