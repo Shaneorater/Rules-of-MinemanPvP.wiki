@@ -1,4 +1,4 @@
-•Members:
+#•Members
 	 -No Stealing
 		-You may take items if given permission from the owner of items
 
@@ -6,4 +6,4 @@
 
 	-If a moderator or higher tells you to do something do it. [PvP only]
 
- 	-You may take your items and logout, but please do not log out with valuables that other people have acquired for the fac.
+ 	-You may take your items and logout, but please do not log out with valuables that other people have acquired for the fac.]
