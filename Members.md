@@ -1,5 +1,5 @@
 # •Members:
-	-1. No Stealing
+	1. No Stealing
 1. 		-You may take items if given permission from the owner of items
 
 1. 	-Do not leave the base at a DTR of less than 3 [May Change/Owner's words will effect this]
